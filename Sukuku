@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>LOUBIG SUKUKU FAIS PAR TA PETITE KUSH 🌿🍃</title>
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(to bottom, #e0f2e9, #c8e6c9); /* vert weed pastel clair */
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111;
+      text-align: center;
+      min-height: 100vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    h1 {
+      font-size: 3.5em;
+      color: #006400; /* vert foncé weed */
+      text-shadow: 2px 2px 8px rgba(0,100,0,0.3);
+      margin: 20px 0;
+    }
+    p.main {
+      font-size: 2.2em;
+      font-weight: bold;
+      color: #c62828; /* rouge pour taper dans l'œil */
+      margin: 30px 0;
+      max-width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #score {
+      font-size: 2.8em;
+      color: #006400;
+      margin: 30px 0;
+      font-weight: bold;
+    }
+    #big-butt {
+      width: 380px;
+      max-width: 90%;
+      height: auto;
+      cursor: pointer;
+      border-radius: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+    }
+    #big-butt:active {
+      transform: scale(1.08);
+    }
+    .weed-plant {
+      position: absolute;
+      width: 100px;
+      height: auto;
+      pointer-events: none;
+      animation: grow 1.8s forwards;
+      opacity: 0;
+    }
+    @keyframes grow {
+      0% { transform: scale(0) rotate(0deg); opacity: 0; }
+      60% { transform: scale(1.3) rotate(15deg); opacity: 1; }
+      100% { transform: scale(1) rotate(-8deg); opacity: 1; }
+    }
+    #margot-head {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 140px;
+      height: auto;
+      border-radius: 50%;
+      border: 6px solid #006400;
+      box-shadow: 0 0 20px rgba(0,100,0,0.5);
+      animation: float 8s infinite ease-in-out;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+  </style>
+</head>
+<body>
+  <img id="margot-head" src="https://w0.peakpx.com/wallpaper/703/871/HD-wallpaper-actresses-margot-robbie-actress-australian-blonde-blue-eyes-face-smile.jpg" alt="Margot Robbie smiling cute">
+  
+  <h1>LOUBIG SUKUKU FAIS PAR TA PETITE KUSH 🌿🍃</h1>
+  
+  <p class="main">Tape sur le gros cul pour farmer de la weed Loubig ! SUKUKU</p>
+  
+  <div id="score">Plantes récoltées par Loubig : 0</div>
+  
+  <img id="big-butt" src="https://thumbs.dreamstime.com/b/attractive-young-caucasian-woman-swimsuit-beach-back-rear-view-girl-blue-sea-water-holiday-summer-vacation-87294607.jpg" alt="Gros cul réaliste femme bikini de dos beach" onclick="clickButt()">
+  
+  <audio id="poufSound" src="https://assets.mixkit.co/sfx/preview/mixkit-cartoon-bubble-pop-1889.mp3"></audio>
+
+  <script>
+    let count = 0;
+    const scoreEl = document.getElementById('score');
+    const butt = document.getElementById('big-butt');
+    const sound = document.getElementById('poufSound');
+
+    function clickButt() {
+      count++;
+      scoreEl.textContent = `Plantes récoltées par Loubig : ${count}`;
+
+      sound.currentTime = 0;
+      sound.play().catch(() => {});
+
+      butt.style.animation = 'none';
+      setTimeout(() => {
+        butt.style.animation = 'bounce 0.4s';
+      }, 10);
+
+      const plant = document.createElement('img');
+      plant.src = "https://img.freepik.com/premium-vector/mascot-character-sticker-cannabis-leaf-with-red-eyes-stoned-face_697324-14854.jpg";
+      plant.className = 'weed-plant';
+      plant.style.left = (Math.random() * 80 + 10) + '%';
+      plant.style.top = (Math.random() * 60 + 20) + '%';
+      document.body.appendChild(plant);
+
+      setTimeout(() => plant.remove(), 2500);
+
+      if (count % 5 === 0) {
+        const loubigMessages = [
+          "SUKUKU ! Loubig a encore farmé la team 🌿🔥",
+          "La team est high grâce à Loubig, SUKUKU forever ! 🍑",
+          "Loubig le goat de Sancy, SUKUKU level max ! 😂",
+          "Tapote encore Loubig, la weed pousse pour la team ! SUKUKU",
+          "SUKUKU ! Gros cul de Loubig fait miracle sur la récolte",
+          "Team Loubig : on farm, on fume, SUKUKU !",
+          "Loubig dit SUKUKU et la plante pop instant ! Respect",
+          "Encore 5 clics et Loubig devient légende de la weed farm 🍃"
+        ];
+        alert(loubigMessages[Math.floor(Math.random() * loubigMessages.length)]);
+      }
+    }
+  </script>
+
+  <style>
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+    }
+  </style>
+</body>
+</html>
